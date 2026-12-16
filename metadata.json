@@ -1,0 +1,6 @@
+{
+  "name": "Halden Peaks Residences",
+  "description": "Scroll-driven alpine elevator ride landing experience for Halden Peaks Residences with an AI private concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
